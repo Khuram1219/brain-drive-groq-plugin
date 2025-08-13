@@ -1,0 +1,532 @@
+/* Groq API Keys Component Styles */
+
+/* Light theme variables (default) */
+:root {
+	--groq-bg-color: #ffffff;
+	--groq-text-color: #2c3e50;
+	--groq-secondary-text: #6c757d;
+	--groq-border-color: #e1e5e9;
+	--groq-card-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+	--groq-input-bg: #ffffff;
+	--groq-input-border: #e1e5e9;
+	--groq-input-text: #2c3e50;
+	--groq-display-bg: #f8f9fa;
+	--groq-info-bg: #f8f9fa;
+	--groq-error-bg: #f8d7da;
+	--groq-error-text: #721c24;
+	--groq-error-border: #f5c6cb;
+	--groq-success-bg: #d4edda;
+	--groq-success-text: #155724;
+	--groq-success-border: #c3e6cb;
+	--groq-button-primary-bg: #007bff;
+	--groq-button-primary-hover: #0056b3;
+	--groq-button-danger-bg: #dc3545;
+	--groq-button-danger-hover: #c82333;
+	--groq-button-secondary-bg: #6c757d;
+	--groq-button-secondary-hover: #5a6268;
+	--groq-button-text: #ffffff;
+	--groq-disabled-bg: #6c757d;
+	--groq-disabled-text: #6c757d;
+	--groq-overlay-bg: rgba(0, 0, 0, 0.5);
+	--groq-modal-bg: #ffffff;
+	--groq-modal-text: #2c3e50;
+	--groq-modal-secondary: #6c757d;
+}
+
+/* Dark theme variables */
+.groq-keys-container.dark {
+	--groq-bg-color: #1a1a1a;
+	--groq-text-color: #e1e5e9;
+	--groq-secondary-text: #adb5bd;
+	--groq-border-color: #333;
+	--groq-card-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+	--groq-input-bg: #2d2d2d;
+	--groq-input-border: #444;
+	--groq-input-text: #e1e5e9;
+	--groq-display-bg: #2d2d2d;
+	--groq-info-bg: #2d2d2d;
+	--groq-error-bg: #2d1b1b;
+	--groq-error-text: #f8d7da;
+	--groq-error-border: #4a2c2c;
+	--groq-success-bg: #1b2d1b;
+	--groq-success-text: #d4edda;
+	--groq-success-border: #2c4a2c;
+	--groq-button-primary-bg: #4dabf7;
+	--groq-button-primary-hover: #3b8fd9;
+	--groq-button-danger-bg: #e74c3c;
+	--groq-button-danger-hover: #c0392b;
+	--groq-button-secondary-bg: #6c757d;
+	--groq-button-secondary-hover: #5a6268;
+	--groq-button-text: #ffffff;
+	--groq-disabled-bg: #6c757d;
+	--groq-disabled-text: #adb5bd;
+	--groq-overlay-bg: rgba(0, 0, 0, 0.5);
+	--groq-modal-bg: #2d2d2d;
+	--groq-modal-text: #e1e5e9;
+	--groq-modal-secondary: #adb5bd;
+}
+
+.groq-keys-container {
+	padding: 1.5rem;
+	border-radius: 8px;
+	transition: all 0.3s ease;
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+	background: var(--groq-bg-color);
+	border: 1px solid var(--groq-border-color);
+	color: var(--groq-text-color);
+}
+
+.groq-keys-container {
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
+		"Ubuntu", "Cantarell", sans-serif;
+	max-width: 800px;
+	margin: 0 auto;
+	padding: 20px;
+	border-radius: 12px;
+	transition: all 0.3s ease;
+	background: var(--groq-bg-color);
+	color: var(--groq-text-color);
+	border: 1px solid var(--groq-border-color);
+	box-shadow: var(--groq-card-shadow);
+}
+
+.groq-keys-header {
+	margin-bottom: 2rem;
+}
+
+.groq-keys-title {
+	display: flex;
+	align-items: center;
+	gap: 0.75rem;
+	margin-bottom: 0.5rem;
+}
+
+.groq-keys-title h3 {
+	margin: 0;
+	font-size: 1.5rem;
+	font-weight: 600;
+}
+
+.groq-keys-description {
+	margin: 0;
+	color: var(--groq-secondary-text);
+	font-size: 0.95rem;
+	line-height: 1.5;
+}
+
+.groq-keys-content {
+	display: flex;
+	flex-direction: column;
+	gap: 1.5rem;
+}
+
+.api-key-section {
+	display: flex;
+	flex-direction: column;
+	gap: 0.75rem;
+}
+
+.api-key-label {
+	font-weight: 600;
+	font-size: 0.95rem;
+	color: var(--groq-text-color);
+}
+
+.api-key-input-container {
+	position: relative;
+	display: flex;
+	align-items: center;
+}
+
+.api-key-input {
+	flex: 1;
+	padding: 0.75rem 1rem;
+	border: 2px solid var(--groq-input-border);
+	border-radius: 6px;
+	font-size: 0.95rem;
+	font-family: "Monaco", "Menlo", "Ubuntu Mono", monospace;
+	transition: all 0.2s ease;
+	background: var(--groq-input-bg);
+	color: var(--groq-input-text);
+}
+
+.api-key-input:focus {
+	outline: none;
+	border-color: var(--groq-button-primary-bg);
+	box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+}
+
+.api-key-input:disabled {
+	background: var(--groq-disabled-bg);
+	color: var(--groq-disabled-text);
+	cursor: not-allowed;
+}
+
+.visibility-toggle {
+	position: absolute;
+	right: 0.75rem;
+	background: none;
+	border: none;
+	cursor: pointer;
+	padding: 0.25rem;
+	border-radius: 4px;
+	transition: background-color 0.2s ease;
+	font-size: 1.1rem;
+}
+
+.visibility-toggle:hover {
+	background: rgba(0, 0, 0, 0.05);
+}
+
+.groq-keys-container.dark .visibility-toggle:hover {
+	background: rgba(255, 255, 255, 0.1);
+}
+
+.visibility-toggle:disabled {
+	cursor: not-allowed;
+	opacity: 0.5;
+}
+
+.api-key-display {
+	position: relative;
+	display: flex;
+	align-items: center;
+	padding: 0.75rem 1rem;
+	border: 2px solid var(--groq-border-color);
+	border-radius: 6px;
+	background: var(--groq-display-bg);
+	color: var(--groq-secondary-text);
+	font-family: "Monaco", "Menlo", "Ubuntu Mono", monospace;
+	font-size: 0.95rem;
+}
+
+.masked-key {
+	flex: 1;
+	letter-spacing: 0.5px;
+	font-weight: 500;
+}
+
+.key-status {
+	margin-left: 1rem;
+	font-size: 0.85rem;
+	font-weight: 500;
+}
+
+.key-status:contains("✅") {
+	color: #28a745;
+}
+
+.key-status:contains("⚠️") {
+	color: #ffc107;
+}
+
+.api-key-help {
+	margin: 0;
+	font-size: 0.85rem;
+	color: var(--groq-secondary-text);
+	line-height: 1.4;
+}
+
+.api-key-link {
+	color: var(--groq-button-primary-bg);
+	text-decoration: none;
+	font-weight: 500;
+}
+
+.api-key-link:hover {
+	text-decoration: underline;
+}
+
+.groq-keys-actions {
+	display: flex;
+	gap: 1rem;
+	align-items: center;
+}
+
+.save-button {
+	padding: 0.75rem 1.5rem;
+	background: var(--groq-button-primary-bg);
+	color: var(--groq-button-text);
+	border: none;
+	border-radius: 6px;
+	font-size: 0.95rem;
+	font-weight: 500;
+	cursor: pointer;
+	transition: all 0.2s ease;
+	min-width: 120px;
+}
+
+.save-button:hover:not(:disabled) {
+	background: var(--groq-button-primary-hover);
+	transform: translateY(-1px);
+}
+
+.save-button:active:not(:disabled) {
+	transform: translateY(0);
+}
+
+.save-button:disabled {
+	background: var(--groq-disabled-bg);
+	cursor: not-allowed;
+	transform: none;
+}
+
+.remove-button {
+	padding: 0.75rem 1.5rem;
+	background: var(--groq-button-danger-bg);
+	color: var(--groq-button-text);
+	border: none;
+	border-radius: 6px;
+	font-size: 0.95rem;
+	font-weight: 500;
+	cursor: pointer;
+	transition: all 0.2s ease;
+	min-width: 120px;
+}
+
+.remove-button:hover:not(:disabled) {
+	background: var(--groq-button-danger-hover);
+	transform: translateY(-1px);
+}
+
+.remove-button:active:not(:disabled) {
+	transform: translateY(0);
+}
+
+.remove-button:disabled {
+	background: var(--groq-disabled-bg);
+	cursor: not-allowed;
+	transform: none;
+}
+
+.error-message {
+	padding: 0.75rem 1rem;
+	background: var(--groq-error-bg);
+	border: 1px solid var(--groq-error-border);
+	border-radius: 6px;
+	color: var(--groq-error-text);
+	font-size: 0.9rem;
+	line-height: 1.4;
+}
+
+.success-message {
+	padding: 0.75rem 1rem;
+	background: var(--groq-success-bg);
+	border: 1px solid var(--groq-success-border);
+	border-radius: 6px;
+	color: var(--groq-success-text);
+	font-size: 0.9rem;
+	line-height: 1.4;
+}
+
+.remove-confirmation {
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background: rgba(0, 0, 0, 0.5);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	z-index: 1000;
+}
+
+.confirmation-content {
+	background: var(--groq-modal-bg);
+	border-radius: 8px;
+	padding: 2rem;
+	max-width: 400px;
+	width: 90%;
+	box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.confirmation-content h4 {
+	margin: 0 0 1rem 0;
+	font-size: 1.25rem;
+	font-weight: 600;
+	color: var(--groq-button-danger-bg);
+}
+
+.confirmation-content p {
+	margin: 0 0 1.5rem 0;
+	color: var(--groq-modal-secondary);
+	line-height: 1.5;
+}
+
+.confirmation-actions {
+	display: flex;
+	gap: 1rem;
+	justify-content: flex-end;
+}
+
+.confirm-button {
+	padding: 0.75rem 1.5rem;
+	background: var(--groq-button-danger-bg);
+	color: var(--groq-button-text);
+	border: none;
+	border-radius: 6px;
+	font-size: 0.95rem;
+	font-weight: 500;
+	cursor: pointer;
+	transition: all 0.2s ease;
+}
+
+.confirm-button:hover:not(:disabled) {
+	background: var(--groq-button-danger-hover);
+}
+
+.confirm-button:disabled {
+	background: var(--groq-disabled-bg);
+	cursor: not-allowed;
+}
+
+.cancel-button {
+	padding: 0.75rem 1.5rem;
+	background: var(--groq-button-secondary-bg);
+	color: var(--groq-button-text);
+	border: none;
+	border-radius: 6px;
+	font-size: 0.95rem;
+	font-weight: 500;
+	cursor: pointer;
+	transition: all 0.2s ease;
+}
+
+.cancel-button:hover:not(:disabled) {
+	background: var(--groq-button-secondary-hover);
+}
+
+.cancel-button:disabled {
+	background: var(--groq-disabled-bg);
+	cursor: not-allowed;
+}
+
+.groq-keys-info {
+	margin-top: 1rem;
+	padding: 1rem;
+	background: var(--groq-info-bg);
+	border-radius: 6px;
+	border-left: 4px solid var(--groq-button-primary-bg);
+}
+
+.groq-keys-info h4 {
+	margin: 0 0 0.75rem 0;
+	font-size: 1rem;
+	font-weight: 600;
+	color: var(--groq-text-color);
+}
+
+.groq-keys-info ul {
+	margin: 0;
+	padding-left: 1.25rem;
+	list-style-type: disc;
+	color: var(--groq-secondary-text);
+}
+
+.groq-keys-info li {
+	margin-bottom: 0.5rem;
+	line-height: 1.4;
+}
+
+.groq-keys-info li:last-child {
+	margin-bottom: 0;
+}
+
+/* Loading and error states */
+.loading-overlay {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 40px;
+	color: var(--groq-secondary-text);
+	transition: color 0.3s ease;
+}
+
+.spinner {
+	border: 3px solid #f3f3f3;
+	border-top: 3px solid #6366f1;
+	border-radius: 50%;
+	width: 24px;
+	height: 24px;
+	animation: spin 1s linear infinite;
+	margin-right: 12px;
+}
+
+@keyframes spin {
+	0% {
+		transform: rotate(0deg);
+	}
+	100% {
+		transform: rotate(360deg);
+	}
+}
+
+@media (max-width: 768px) {
+	.groq-keys-container {
+		padding: 1rem;
+	}
+
+	.groq-keys-title h3 {
+		font-size: 1.25rem;
+	}
+
+	.groq-keys-actions {
+		flex-direction: column;
+		gap: 0.75rem;
+	}
+
+	.save-button,
+	.remove-button {
+		width: 100%;
+		min-width: auto;
+	}
+
+	.confirmation-actions {
+		flex-direction: column;
+	}
+
+	.confirm-button,
+	.cancel-button {
+		width: 100%;
+	}
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+	.groq-keys-container {
+		border: 2px solid var(--groq-text-color);
+	}
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+	.groq-keys-container,
+	.groq-keys-title h3,
+	.groq-keys-description,
+	.api-key-label,
+	.api-key-input,
+	.visibility-toggle,
+	.api-key-display,
+	.masked-key,
+	.api-key-help,
+	.save-button,
+	.remove-button,
+	.error-message,
+	.success-message,
+	.confirmation-content,
+	.confirmation-content h4,
+	.confirmation-content p,
+	.confirm-button,
+	.cancel-button,
+	.groq-keys-info,
+	.groq-keys-info h4,
+	.groq-keys-info li,
+	.loading-overlay {
+		transition: none;
+	}
+
+	.spinner {
+		animation: none;
+	}
+}
